@@ -1,0 +1,6 @@
+*.exe
+*.pdb
+*.wrdl.p*
+*.wrdl.part
+bin/
+obj/
